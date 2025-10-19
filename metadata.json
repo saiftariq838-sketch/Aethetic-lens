@@ -1,0 +1,5 @@
+{
+  "name": "AestheticLens",
+  "description": "An AI-powered photo editing app that lets you transform ordinary photos into extraordinary visuals with simple text commands, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
